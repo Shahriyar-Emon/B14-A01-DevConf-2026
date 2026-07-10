@@ -1,0 +1,50 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter';
+}
+
+
+/* Navbar Start */
+nav{
+    display: flex;
+    justify-content: space-between;
+    padding: 18px 0px;
+}
+
+.nav-container{
+    max-width: 1200px;
+    margin: auto;
+}
+
+ul{
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    list-style: none;
+    align-items: center;
+}
+
+ul li a{
+    text-decoration: none;
+}
+
+.cmn-button{
+    background-color: #1D4ED8;
+    padding: 10px 30px;
+    border-radius: 8px;
+    color: white;
+    font-size: 15px;
+    border: none;
+    cursor: pointer;
+
+}
+/* Navbar End */
+
+/* Hero Section Style */
+.sec-pdiv img{
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    
+}
