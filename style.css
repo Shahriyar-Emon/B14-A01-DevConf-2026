@@ -1,4 +1,4 @@
-*{
+* {
     margin: 0;
     padding: 0;
     font-family: 'Inter';
@@ -6,18 +6,18 @@
 
 
 /* Navbar Start */
-nav{
+nav {
     display: flex;
     justify-content: space-between;
     padding: 18px 0px;
 }
 
-.nav-container{
+.nav-container {
     max-width: 1200px;
     margin: auto;
 }
 
-ul{
+ul {
     display: flex;
     justify-content: space-between;
     gap: 20px;
@@ -25,12 +25,12 @@ ul{
     align-items: center;
 }
 
-ul li a{
-     color: #575757;
+ul li a {
+    color: #575757;
     text-decoration: none;
 }
 
-.cmn-button{
+.cmn-button {
     background-color: #1D4ED8;
     padding: 10px 30px;
     border-radius: 8px;
@@ -40,10 +40,11 @@ ul li a{
     cursor: pointer;
 
 }
+
 /* Navbar End */
 
 /* Hero Section Style */
-.hero-parent{
+.hero-parent {
     min-height: 100vh;
     background-image: url(./assets/banner.jpg);
     background-repeat: no-repeat;
@@ -53,40 +54,43 @@ ul li a{
     justify-content: center;
     align-items: center;
 }
-.hero-sub-parent{
+
+.hero-sub-parent {
     text-align: center;
     color: white;
-    height:80vh;
+    height: 80vh;
     display: flex;
     flex-direction: column;
     align-items: center;
 }
 
-.hero-sub-parent h1{
-     font-size: 50px; 
+.hero-sub-parent h1 {
+    font-size: 50px;
 }
-.hero-sub-parent p{
+
+.hero-sub-parent p {
     max-width: 600px;
     margin-top: 15px;
 }
 
-.hero-btn{
-     margin-top: auto;
+.hero-btn {
+    margin-top: auto;
 }
+
 /* Hero Section End */
 
 
 /* Speakers Section Style */
-.speaker-parent{
+.speaker-parent {
     margin: 40px auto;
-    
+
 }
 
-.speaker-parent h1{
+.speaker-parent h1 {
     text-align: center;
 }
 
-.speakers{
+.speakers {
     width: 75%;
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -95,27 +99,29 @@ ul li a{
     object-fit: cover;
 }
 
-.speaker{
-    box-shadow: 0px 4px 8px 0px rgba(0,0,0,0.2);
+.speaker {
+    box-shadow: 0px 4px 8px 0px rgba(0, 0, 0, 0.2);
     border-radius: 8px;
 }
 
-img{
+img {
     width: 100%;
     border-radius: 3px;
 }
-.speaker-info h5{
-   color: #1D4ED8;
-   margin-top: 10px;
-   margin-bottom: 10px;
-}
-.speaker-info p{
-    color: #575757;
+
+.speaker-info h5 {
+    color: #1D4ED8;
     margin-top: 10px;
-    margin-bottom: 20px; 
+    margin-bottom: 10px;
 }
 
-.speaker-info{
+.speaker-info p {
+    color: #575757;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+.speaker-info {
     margin-left: 20px;
 }
 
@@ -124,39 +130,41 @@ img{
 
 
 /* Spot Section Start */
-.spot-parent{
+.spot-parent {
     margin: 150px auto;
     text-align: center;
     max-width: 900px;
 }
-.spot-parent p{
+
+.spot-parent p {
     margin-top: 10px;
     color: #575757;
 }
-.spots{
+
+.spots {
     margin-top: 20px;
     display: grid;
-    grid-template-columns: repeat(3,1fr);
+    grid-template-columns: repeat(3, 1fr);
     grid-gap: 30px;
     max-width: 1200px;
     align-items: stretch;
 }
 
 
-.spots-pricing{
-   padding: 10px;
-   border-radius: 10px;
-   box-shadow: 0px 8px 8px 0px rgba(0,0,0,0.2);
-   text-align: left;
-   margin-top: 20px;
-   
+.spots-pricing {
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0px 8px 8px 0px rgba(0, 0, 0, 0.2);
+    text-align: left;
+    margin-top: 20px;
+
 }
 
-.spots-pricing hr{
+.spots-pricing hr {
     margin: 25px auto;
 }
 
-.spot-info ul{
+.spot-info ul {
     display: flex;
     flex-direction: column;
     list-style-type: disc;
@@ -165,12 +173,12 @@ img{
     font-size: smaller;
 }
 
-.spot-info li::marker{
+.spot-info li::marker {
     color: #1D4ED8;
 }
 
-.outline-btn{
-    background-color:white ;
+.outline-btn {
+    background-color: white;
     padding: 10px 30px;
     border-radius: 8px;
     color: #1D4ED8;
@@ -179,27 +187,377 @@ img{
     cursor: pointer;
 }
 
-.color-spot{
+.color-spot {
     background-color: #0D1B2A;
 }
 
-.spot-info button{
+.spot-info button {
     width: 100%;
-    margin:20px auto;
+    margin: 20px auto;
 }
- .color-spot h6{
-    color: #1D4ED8;
- }
- .color-spot h1{
-    color: #ffffff;
- }
 
- .color-spot ul{
+.color-spot h6 {
+    color: #1D4ED8;
+}
+
+.color-spot h1 {
     color: #ffffff;
- }
-.third-card{
+}
+
+.color-spot ul {
+    color: #ffffff;
+}
+
+.third-card {
     border-color: #575757;
     color: #000000;
     margin: 5px auto;
 }
+
 /* Spot Section End */
+
+
+
+/* ==========================
+   Conference Schedule Section
+============================= */
+
+.schedule-section {
+    max-width: 1200px;
+    margin: 150px auto;
+    padding: 0 20px;
+}
+
+/* Heading */
+
+.schedule-heading {
+    text-align: center;
+    max-width: 750px;
+    margin: auto;
+}
+
+.schedule-tag {
+    display: inline-block;
+    background: rgba(29, 78, 216, .08);
+    color: #1D4ED8;
+    padding: 8px 18px;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+}
+
+.schedule-heading h2 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.schedule-heading p {
+    color: #575757;
+    line-height: 1.8;
+    font-size: 17px;
+}
+
+/* ==========================
+      Day Tabs
+============================= */
+
+.day-tabs {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin: 60px 0;
+    flex-wrap: wrap;
+}
+
+.day {
+    background: #ffffff;
+    border: 1px solid #E5E7EB;
+    border-radius: 14px;
+    padding: 18px 35px;
+    text-align: center;
+    cursor: pointer;
+    transition: .35s;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, .05);
+}
+
+.day:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 45px rgba(0, 0, 0, .12);
+}
+
+.day h3 {
+    font-size: 20px;
+    margin-bottom: 6px;
+}
+
+.day span {
+    color: #575757;
+    font-size: 14px;
+}
+
+.active {
+    background: #1D4ED8;
+    color: white;
+}
+
+.active span {
+    color: white;
+}
+
+/* ==========================
+        Timeline
+============================= */
+
+.timeline {
+    position: relative;
+    margin-top: 40px;
+}
+
+.timeline::before {
+    content: "";
+    position: absolute;
+    left: 140px;
+    top: 0;
+    width: 4px;
+    height: 100%;
+    background: linear-gradient(to bottom,
+            #2563EB,
+            #60A5FA);
+    border-radius: 50px;
+}
+
+/* ==========================
+      Timeline Item
+============================= */
+
+.timeline-item {
+    display: grid;
+    grid-template-columns: 120px 40px 1fr;
+    gap: 20px;
+    margin-bottom: 45px;
+    position: relative;
+}
+
+.timeline-time {
+    text-align: right;
+    font-weight: 700;
+    color: #1D4ED8;
+    padding-top: 8px;
+    font-size: 15px;
+}
+
+.timeline-dot {
+    width: 18px;
+    height: 18px;
+    background: white;
+    border: 5px solid #1D4ED8;
+    border-radius: 50%;
+    z-index: 5;
+    margin-left: 11px;
+    margin-top: 8px;
+    box-shadow: 0 0 0 6px rgba(29, 78, 216, .12);
+}
+
+/* ==========================
+      Content Card
+============================= */
+
+.timeline-content {
+
+    background: white;
+
+    border-radius: 18px;
+
+    padding: 28px;
+
+    border: 1px solid #ECECEC;
+
+    transition: .35s;
+
+    box-shadow: 0 15px 35px rgba(15, 23, 42, .06);
+
+}
+
+.timeline-content:hover {
+
+    transform: translateY(-8px);
+
+    box-shadow: 0 25px 60px rgba(15, 23, 42, .15);
+
+    border-left: 6px solid #1D4ED8;
+
+}
+
+.timeline-content h3 {
+
+    margin: 18px 0 12px;
+
+    font-size: 24px;
+
+}
+
+.timeline-content p {
+
+    color: #575757;
+
+    line-height: 1.8;
+
+    margin-bottom: 22px;
+
+}
+
+/* ==========================
+        Badges
+============================= */
+
+.badge {
+
+    display: inline-block;
+
+    padding: 8px 16px;
+
+    border-radius: 40px;
+
+    color: white;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    letter-spacing: 1px;
+
+}
+
+.keynote {
+
+    background: #2563EB;
+
+}
+
+.workshop {
+
+    background: #16A34A;
+
+}
+
+.panel {
+
+    background: #F59E0B;
+
+}
+
+.security {
+
+    background: #DC2626;
+
+}
+
+.networking {
+
+    background: #7C3AED;
+
+}
+
+/* ==========================
+        Meta
+============================= */
+
+.schedule-meta {
+
+    display: flex;
+
+    gap: 25px;
+
+    flex-wrap: wrap;
+
+    color: #575757;
+
+    font-size: 15px;
+
+    font-weight: 500;
+
+}
+
+/* ==========================
+      Responsive
+============================= */
+
+@media(max-width:992px) {
+
+    .timeline::before {
+
+        display: none;
+
+    }
+
+    .timeline-item {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .timeline-time {
+
+        text-align: left;
+
+        padding: 0;
+
+    }
+
+    .timeline-dot {
+
+        display: none;
+
+    }
+
+    .timeline-content {
+
+        margin-top: 8px;
+
+    }
+
+    .day {
+
+        width: 100%;
+
+    }
+
+    .schedule-heading h2 {
+
+        font-size: 34px;
+
+    }
+
+}
+
+@media(max-width:576px) {
+
+    .schedule-heading h2 {
+
+        font-size: 30px;
+
+    }
+
+    .timeline-content {
+
+        padding: 22px;
+
+    }
+
+    .timeline-content h3 {
+
+        font-size: 20px;
+
+    }
+
+    .schedule-meta {
+
+        flex-direction: column;
+
+        gap: 10px;
+
+    }
+
+}
