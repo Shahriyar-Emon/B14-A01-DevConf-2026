@@ -473,10 +473,12 @@ footer{
     gap: 18px;
     margin-bottom: 20px;
 }
-.icons img{
-    width: 32px;
-    cursor: pointer;
-    transition: 0.3;
+
+.footer-right hr{
+    margin-top: 10px;
+}
+.footer-right p{
+   margin-top: 20px;
 }
 
 /* Footer End here */
